@@ -72,7 +72,7 @@ fun ScenesScreen(state: AppState, onNew: () -> Unit, onEdit: (Scene) -> Unit) {
                     scene = s,
                     device = state.device,
                     onToggle = {
-                        val updated = s.copyDeep().apply { enabled = !enabled }
+                        val updated = s.copyDeep().apply { this.enabled = !this.enabled }
                         state.scenes = state.scenes.map { if (it.id == s.id) updated else it }
                         state.saveScenes()
                         state.toast("${s.name} ${if (updated.enabled) "已启用" else "已停用"}")

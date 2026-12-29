@@ -53,7 +53,7 @@ object ConditionEvaluator {
 
     /** 边沿触发：条件状态由 false → true 才执行动作，避免重复下发；force=true 时强制重跑 */
     fun evaluateAll(
-        scenes: MutableList<Scene>,
+        scenes: List<Scene>,
         device: DeviceState,
         repo: SceneRepository,
         controller: SystemController,

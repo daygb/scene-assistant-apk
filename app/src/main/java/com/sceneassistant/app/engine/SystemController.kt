@@ -275,7 +275,7 @@ class SystemController(private val context: Context) {
     /** 打开系统个人热点设置页 */
     fun openHotspotSettings() {
         runCatching {
-            context.startActivity(Intent(Settings.ACTION_WIFI_AP_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+            context.startActivity(Intent(Intent.ACTION_MAIN).setClassName("com.android.settings", "com.android.settings.TetherSettings").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
         }.onFailure {
             runCatching { context.startActivity(Intent(Settings.ACTION_WIFI_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
         }
