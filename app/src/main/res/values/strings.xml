@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">场景助手</string>
+    <string name="channel_name">场景自动监测</string>
+    <string name="channel_desc">后台持续监听触发条件并自动执行场景动作</string>
+</resources>
